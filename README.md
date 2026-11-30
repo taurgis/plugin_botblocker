@@ -1,5 +1,7 @@
 # BotBlocker for Salesforce B2C Commerce Cloud
 
+[![Buy Me a Coffee](https://img.shields.io/badge/Buy%20Me%20a%20Coffee-ffdd00?logo=buy-me-a-coffee&logoColor=black)](https://buymeacoffee.com/taurgis)
+
 BotBlocker provides request filtering, IP/user-agent reputation checks, and Business Manager tooling for Salesforce B2C Commerce Cloud (SFCC). The package is split into cartridges for storefront interception, integration logic, Business Manager UI, and scheduled jobs.
 
 ## Features
@@ -71,3 +73,9 @@ For issues or feature requests, open a GitHub issue. For security reports, pleas
 ## License
 
 This project is licensed under the MIT License. See [LICENSE](LICENSE).
+
+## Buy me a coffee
+
+If this project is useful to you, you can buy me a coffee.
+
+[![Buy Me a Coffee](https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png)](https://buymeacoffee.com/taurgis)
